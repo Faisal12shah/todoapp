@@ -1,0 +1,4 @@
+# Python 3.13+ requirements for CLI Todo Application
+
+# No external dependencies required - using only Python standard library
+# As per constitution: Minimal Dependencies principle
